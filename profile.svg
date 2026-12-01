@@ -46,35 +46,35 @@
   <!-- LANGUAGE_STATS_START -->
   <g id="language-usage">
     <text x="54" y="634" class="section">LANGUAGE USAGE</text>
-    <text x="906" y="634" text-anchor="end" class="section">PUBLIC REPOS · UPDATED 2026-11-01</text>
+    <text x="906" y="634" text-anchor="end" class="section">PUBLIC REPOS · UPDATED 2026-12-01</text>
     <text x="54" y="665" class="tech">TypeScript</text>
     <rect x="190" y="652" width="570" height="8" rx="2" fill="#21262d"/>
     <rect x="190" y="652" width="570.00" height="8" rx="2" fill="#3178C6"/>
-    <text x="906" y="665" text-anchor="end" class="mono">55.2%</text>
+    <text x="906" y="665" text-anchor="end" class="mono">57.9%</text>
     <text x="54" y="690" class="tech">Lua</text>
     <rect x="190" y="677" width="570" height="8" rx="2" fill="#21262d"/>
-    <rect x="190" y="677" width="355.97" height="8" rx="2" fill="#000080"/>
-    <text x="906" y="690" text-anchor="end" class="mono">34.5%</text>
+    <rect x="190" y="677" width="354.38" height="8" rx="2" fill="#000080"/>
+    <text x="906" y="690" text-anchor="end" class="mono">36.0%</text>
     <text x="54" y="715" class="tech">JavaScript</text>
     <rect x="190" y="702" width="570" height="8" rx="2" fill="#21262d"/>
-    <rect x="190" y="702" width="58.68" height="8" rx="2" fill="#F7DF1E"/>
-    <text x="906" y="715" text-anchor="end" class="mono">5.7%</text>
+    <rect x="190" y="702" width="21.07" height="8" rx="2" fill="#F7DF1E"/>
+    <text x="906" y="715" text-anchor="end" class="mono">2.1%</text>
     <text x="54" y="740" class="tech">C#</text>
     <rect x="190" y="727" width="570" height="8" rx="2" fill="#21262d"/>
-    <rect x="190" y="727" width="15.99" height="8" rx="2" fill="#512BD4"/>
-    <text x="906" y="740" text-anchor="end" class="mono">1.5%</text>
-    <text x="54" y="765" class="tech">CSS</text>
+    <rect x="190" y="727" width="15.92" height="8" rx="2" fill="#512BD4"/>
+    <text x="906" y="740" text-anchor="end" class="mono">1.6%</text>
+    <text x="54" y="765" class="tech">HTML</text>
     <rect x="190" y="752" width="570" height="8" rx="2" fill="#21262d"/>
-    <rect x="190" y="752" width="15.90" height="8" rx="2" fill="#663399"/>
-    <text x="906" y="765" text-anchor="end" class="mono">1.5%</text>
-    <text x="54" y="790" class="tech">HTML</text>
+    <rect x="190" y="752" width="9.76" height="8" rx="2" fill="#E34F26"/>
+    <text x="906" y="765" text-anchor="end" class="mono">1.0%</text>
+    <text x="54" y="790" class="tech">CSS</text>
     <rect x="190" y="777" width="570" height="8" rx="2" fill="#21262d"/>
-    <rect x="190" y="777" width="11.04" height="8" rx="2" fill="#E34F26"/>
-    <text x="906" y="790" text-anchor="end" class="mono">1.1%</text>
+    <rect x="190" y="777" width="9.43" height="8" rx="2" fill="#663399"/>
+    <text x="906" y="790" text-anchor="end" class="mono">1.0%</text>
     <text x="54" y="815" class="tech">Python</text>
     <rect x="190" y="802" width="570" height="8" rx="2" fill="#21262d"/>
-    <rect x="190" y="802" width="4.63" height="8" rx="2" fill="#3776AB"/>
-    <text x="906" y="815" text-anchor="end" class="mono">0.4%</text>
+    <rect x="190" y="802" width="4.61" height="8" rx="2" fill="#3776AB"/>
+    <text x="906" y="815" text-anchor="end" class="mono">0.5%</text>
   </g>
   <!-- LANGUAGE_STATS_END -->
   <line x1="54" y1="875" x2="906" y2="875" stroke="#30363d"/>
